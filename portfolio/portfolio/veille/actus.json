@@ -1,5 +1,13 @@
 [
  {
+  "titre": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+  "date": "2026-11-28",
+  "theme": "OSINT",
+  "source": "Bellingcat",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
+ },
+ {
   "titre": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
   "date": "2026-11-23",
   "theme": "Ransomware",
@@ -30,13 +38,5 @@
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/"
- },
- {
-  "titre": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
-  "date": "2026-11-02",
-  "theme": "OSINT",
-  "source": "Bellingcat",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/"
  }
 ]
