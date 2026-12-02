@@ -1,5 +1,13 @@
 [
  {
+  "titre": "The December Daily: Test Yourself With Our Geolocation Challenge",
+  "date": "2026-12-01",
+  "theme": "OSINT",
+  "source": "Bellingcat",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
+ },
+ {
   "titre": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
   "date": "2026-11-28",
   "theme": "OSINT",
@@ -30,13 +38,5 @@
   "source": "Dark Reading",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline"
- },
- {
-  "titre": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-  "date": "2026-11-05",
-  "theme": "OSINT",
-  "source": "Bellingcat",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/"
  }
 ]
