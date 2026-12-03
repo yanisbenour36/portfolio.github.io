@@ -1,5 +1,29 @@
 [
  {
+  "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+  "date": "2026-12-03",
+  "theme": "Ransomware",
+  "source": "SecurityWeek",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+ },
+ {
+  "titre": "UK announces ransomware payment ban for public sector orgs",
+  "date": "2026-12-03",
+  "theme": "Ransomware",
+  "source": "BleepingComputer",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+ },
+ {
+  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+  "date": "2026-12-02",
+  "theme": "Ransomware",
+  "source": "ZATAZ",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/"
+ },
+ {
   "titre": "The December Daily: Test Yourself With Our Geolocation Challenge",
   "date": "2026-12-01",
   "theme": "OSINT",
@@ -16,27 +40,11 @@
   "lien": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
  },
  {
-  "titre": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-  "date": "2026-11-23",
-  "theme": "Ransomware",
-  "source": "Dark Reading",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors"
- },
- {
   "titre": "UNREDACTED Magazine Issue 014",
   "date": "2026-11-19",
   "theme": "OSINT",
   "source": "IntelTechniques",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://inteltechniques.com/blog/posts/unredacted014.html"
- },
- {
-  "titre": "Ransomware Attacks Increase Behind AI, but Payments Decline",
-  "date": "2026-11-16",
-  "theme": "Ransomware",
-  "source": "Dark Reading",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline"
  }
 ]
