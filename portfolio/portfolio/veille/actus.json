@@ -1,27 +1,27 @@
 [
  {
-  "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-  "date": "2026-12-03",
+  "titre": "UK Advances Targeted Ransomware Payment Ban",
+  "date": "2026-12-04",
   "theme": "Ransomware",
   "source": "SecurityWeek",
   "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+  "lien": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
  },
  {
-  "titre": "UK announces ransomware payment ban for public sector orgs",
+  "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "date": "2026-12-04",
+  "theme": "Ransomware",
+  "source": "The Hacker News",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+ },
+ {
+  "titre": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
   "date": "2026-12-03",
   "theme": "Ransomware",
-  "source": "BleepingComputer",
+  "source": "Dark Reading",
   "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
- },
- {
-  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-  "date": "2026-12-02",
-  "theme": "Ransomware",
-  "source": "ZATAZ",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/"
+  "lien": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
  },
  {
   "titre": "The December Daily: Test Yourself With Our Geolocation Challenge",
