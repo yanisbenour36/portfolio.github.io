@@ -1,5 +1,13 @@
 [
  {
+  "titre": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+  "date": "2026-12-05",
+  "theme": "OSINT",
+  "source": "Bellingcat",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
+ },
+ {
   "titre": "UK Advances Targeted Ransomware Payment Ban",
   "date": "2026-12-04",
   "theme": "Ransomware",
@@ -38,13 +46,5 @@
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
- },
- {
-  "titre": "UNREDACTED Magazine Issue 014",
-  "date": "2026-11-19",
-  "theme": "OSINT",
-  "source": "IntelTechniques",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://inteltechniques.com/blog/posts/unredacted014.html"
  }
 ]
