@@ -1,19 +1,19 @@
 [
  {
+  "titre": "AI-Assisted OSINT Practitioner Guidelines",
+  "date": "2026-12-07",
+  "theme": "OSINT",
+  "source": "IntelTechniques",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://inteltechniques.com/blog/posts/ai-osint-guide.html"
+ },
+ {
   "titre": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
   "date": "2026-12-05",
   "theme": "OSINT",
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
- },
- {
-  "titre": "UK Advances Targeted Ransomware Payment Ban",
-  "date": "2026-12-04",
-  "theme": "Ransomware",
-  "source": "SecurityWeek",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
  },
  {
   "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -40,11 +40,11 @@
   "lien": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
  },
  {
-  "titre": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-  "date": "2026-11-28",
-  "theme": "OSINT",
-  "source": "Bellingcat",
+  "titre": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
+  "date": "2026-11-23",
+  "theme": "Ransomware",
+  "source": "Dark Reading",
   "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
+  "lien": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors"
  }
 ]
