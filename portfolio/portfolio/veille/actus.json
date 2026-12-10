@@ -1,5 +1,13 @@
 [
  {
+  "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "date": "2026-12-09",
+  "theme": "Ransomware",
+  "source": "BleepingComputer",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+ },
+ {
   "titre": "AI-Assisted OSINT Practitioner Guidelines",
   "date": "2026-12-07",
   "theme": "OSINT",
@@ -38,13 +46,5 @@
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
- },
- {
-  "titre": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-  "date": "2026-11-23",
-  "theme": "Ransomware",
-  "source": "Dark Reading",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors"
  }
 ]
