@@ -1,11 +1,19 @@
 [
  {
-  "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
-  "date": "2026-12-09",
+  "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+  "date": "2026-12-10",
   "theme": "Ransomware",
   "source": "BleepingComputer",
   "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+  "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+ },
+ {
+  "titre": "Emperador Ransomware Attack Spills From One Company to Another",
+  "date": "2026-12-10",
+  "theme": "Ransomware",
+  "source": "Dark Reading",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
  },
  {
   "titre": "AI-Assisted OSINT Practitioner Guidelines",
@@ -22,14 +30,6 @@
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
- },
- {
-  "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-  "date": "2026-12-04",
-  "theme": "Ransomware",
-  "source": "The Hacker News",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
  },
  {
   "titre": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
