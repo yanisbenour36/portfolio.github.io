@@ -1,19 +1,27 @@
 [
  {
-  "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-  "date": "2026-12-10",
-  "theme": "Ransomware",
-  "source": "BleepingComputer",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
- },
- {
-  "titre": "Emperador Ransomware Attack Spills From One Company to Another",
-  "date": "2026-12-10",
+  "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
+  "date": "2026-12-11",
   "theme": "Ransomware",
   "source": "Dark Reading",
   "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
+  "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+ },
+ {
+  "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+  "date": "2026-12-11",
+  "theme": "Ransomware",
+  "source": "BleepingComputer",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+ },
+ {
+  "titre": "Authorities Dismantle Chaos Ransomware Infrastructure",
+  "date": "2026-12-11",
+  "theme": "Ransomware",
+  "source": "SecurityWeek",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
  },
  {
   "titre": "AI-Assisted OSINT Practitioner Guidelines",
@@ -30,14 +38,6 @@
   "source": "Bellingcat",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
- },
- {
-  "titre": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
-  "date": "2026-12-03",
-  "theme": "Ransomware",
-  "source": "Dark Reading",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
  },
  {
   "titre": "The December Daily: Test Yourself With Our Geolocation Challenge",
