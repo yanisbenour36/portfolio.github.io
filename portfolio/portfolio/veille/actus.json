@@ -16,20 +16,20 @@
   "lien": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
  },
  {
-  "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
-  "date": "2026-12-14",
-  "theme": "Ransomware",
-  "source": "ZATAZ",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/"
- },
- {
   "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
   "date": "2026-12-14",
   "theme": "Ransomware",
   "source": "The Hacker News",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+ },
+ {
+  "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
+  "date": "2026-12-11",
+  "theme": "Ransomware",
+  "source": "Dark Reading",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
  },
  {
   "titre": "AI-Assisted OSINT Practitioner Guidelines",
