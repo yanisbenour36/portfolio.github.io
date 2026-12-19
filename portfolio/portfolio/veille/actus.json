@@ -1,13 +1,5 @@
 [
  {
-  "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
-  "date": "2026-12-17",
-  "theme": "Ransomware",
-  "source": "BleepingComputer",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
- },
- {
   "titre": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
   "date": "2026-12-16",
   "theme": "OSINT",
@@ -16,20 +8,20 @@
   "lien": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
  },
  {
-  "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-  "date": "2026-12-14",
-  "theme": "Ransomware",
-  "source": "The Hacker News",
-  "resume": "Article à lire sur le site de la source.",
-  "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
- },
- {
   "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
   "date": "2026-12-11",
   "theme": "Ransomware",
   "source": "Dark Reading",
   "resume": "Article à lire sur le site de la source.",
   "lien": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+ },
+ {
+  "titre": "Emperador Ransomware Attack Spills From One Company to Another",
+  "date": "2026-12-10",
+  "theme": "Ransomware",
+  "source": "Dark Reading",
+  "resume": "Article à lire sur le site de la source.",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
  },
  {
   "titre": "AI-Assisted OSINT Practitioner Guidelines",
